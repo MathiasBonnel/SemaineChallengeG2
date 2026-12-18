@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <Compile Update="Vues\FormConnexion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Vues\FormPrincipal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Vues\VueBase.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Vues\VueCatalogue.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Vues\VueComptes.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Vues\VueLancement.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Vues\VueLettres.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Vues\VueMesFabrications.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Vues\VueStocks.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Vues\VueTableauDeBord.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
